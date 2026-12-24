@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local configuration / secrets
+.env
+.env.*
+!.env.example
+
+# Frontend tooling (nothing yet, but keeps the tree clean later)
+node_modules/
+dist/
+
+# Editors and OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
